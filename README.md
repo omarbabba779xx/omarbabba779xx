@@ -19,13 +19,6 @@ On the governance side I worked a complete **[ISMS dossier of a fictional water 
 
 I publish **[monthly threat intelligence reports](https://omarbabba.co/blog/)** covering incidents, detection implications, and ATT&CK techniques, with cited sources and evidence grading.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-dark.svg" />
-  <img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-light.svg" alt="Toolbox. Governance and risk: ISO/IEC 27001, ISO/IEC 27005, NIST SP 800-30, GDPR, Moroccan Law 05-20 and 09-08. Detection: Wazuh, Splunk, Sigma, Sysmon, MITRE ATT&amp;CK. Investigation: Wireshark, Zeek, REMnux, NetworkMiner. Engineering: Python, Linux, Docker, n8n, Git." width="100%" />
-</picture>
-
 <details>
 <summary><strong>Background, experience & languages</strong></summary>
 
