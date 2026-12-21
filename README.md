@@ -5,9 +5,24 @@
   <img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-header-light.svg" alt="Omar Babba. Governance and risk, detection engineering, and incident response. Open to a final-year internship (PFE) from February 2027. Tangier, Morocco." width="100%" />
 </picture>
 
-**[Portfolio ↗](https://omarbabba.co/)** &nbsp; / &nbsp; **[LinkedIn ↗](https://linkedin.com/in/omarbabba)** &nbsp; / &nbsp; **[Email ↗](mailto:omarbabba27@gmail.com)**
+<p align="center">
+<a href="https://omarbabba.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/btn-portfolio-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/btn-portfolio-light.svg" alt="Portfolio" width="150" /></picture></a>
+<a href="https://linkedin.com/in/omarbabba"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/btn-linkedin-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/btn-linkedin-light.svg" alt="LinkedIn" width="150" /></picture></a>
+<a href="mailto:omarbabba27@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/btn-email-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/btn-email-light.svg" alt="Email" width="150" /></picture></a>
+</p>
 
 I'm a final-year Computer Science & Networks engineering student at **EMSI Tanger**, moving toward **security governance and risk** with a SOC background. I have built detection pipelines and investigated endpoint and network telemetry; I now use that ground-level view to write risk scenarios that match how attacks actually unfold, to judge whether a control really works, and to ask for evidence a SOC can produce. My governance work so far is project work, not yet professional experience.
+
+## Featured work
+
+<p align="center">
+<a href="https://github.com/omarbabba779xx/kontrol"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-kontrol-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-kontrol-light.svg" alt="Kontrol: ISMS and GRC platform with evidence-backed controls, 13 frameworks" width="410" /></picture></a>
+<a href="https://github.com/omarbabba779xx/windows11-cis-hardening-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-windows-cis-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-windows-cis-light.svg" alt="Windows 11 CIS hardening and audit: 618 of 647 controls compliant" width="410" /></picture></a>
+<a href="https://github.com/omarbabba779xx/soc-detection-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-socforge-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-socforge-light.svg" alt="SocForge: end-to-end SOC lab, 29 detection rules" width="410" /></picture></a>
+<a href="https://github.com/omarbabba779xx/PFA-SOC-IA"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-aegis-dark.svg" /><img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/card-aegis-light.svg" alt="Aegis-SOC-IA: AI-augmented SOC pipeline, ATT&amp;CK mapping raised to 100% on a 25-alert set" width="410" /></picture></a>
+</p>
+
+<sub>* ATT&amp;CK mapping completeness raised from 40% to 100% on a 25-alert evaluation set, in an isolated lab.</sub>
 
 ## Research & practice
 
@@ -15,10 +30,14 @@ On the governance side I worked a complete **[ISMS dossier of a fictional water 
 
 I publish **[monthly threat intelligence reports](https://omarbabba.co/blog/)** covering incidents, detection implications, and ATT&CK techniques, with cited sources and evidence grading.
 
-**Governance & risk** &nbsp; ISO/IEC 27001 · ISO/IEC 27005 · NIST SP 800-30 · GDPR · Moroccan Law 05-20 and 09-08<br>
-**Detection** &nbsp; Wazuh · Splunk · Sigma · Sysmon · MITRE ATT&CK<br>
-**Investigation** &nbsp; Wireshark · Zeek · REMnux · NetworkMiner<br>
-**Engineering** &nbsp; Python · Linux · Docker · n8n · Git
+## Toolbox
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-dark-mobile.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-light-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-dark.svg" />
+  <img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/toolbox-light.svg" alt="Toolbox. Governance and risk: ISO/IEC 27001, ISO/IEC 27005, NIST SP 800-30, GDPR, Moroccan Law 05-20 and 09-08. Detection: Wazuh, Splunk, Sigma, Sysmon, MITRE ATT&amp;CK. Investigation: Wireshark, Zeek, REMnux, NetworkMiner. Engineering: Python, Linux, Docker, n8n, Git." width="100%" />
+</picture>
 
 <details>
 <summary><strong>Background, experience & languages</strong></summary>
@@ -38,5 +57,8 @@ First hands-on exposure to enterprise security within the cybersecurity departme
 
 ---
 
-**Looking for a final-year internship (PFE) from February 2027** in security governance, risk and compliance, in Morocco or remotely. A role that keeps a link with SOC operations suits me well.<br>
-[omarbabba27@gmail.com](mailto:omarbabba27@gmail.com) · [LinkedIn](https://linkedin.com/in/omarbabba) · [omarbabba.co](https://omarbabba.co/)
+<p align="center">
+<strong>Looking for a final-year internship (PFE) from February 2027</strong><br>
+Security governance, risk and compliance · Morocco or remote · ideally with a link to SOC operations<br><br>
+<a href="mailto:omarbabba27@gmail.com">omarbabba27@gmail.com</a> · <a href="https://linkedin.com/in/omarbabba">LinkedIn</a> · <a href="https://omarbabba.co/">omarbabba.co</a>
+</p>
