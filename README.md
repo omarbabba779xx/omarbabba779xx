@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-header-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-header-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-header-dark.svg" />
-  <img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-header-light.svg" alt="Omar Babba. Governance and risk, detection engineering, and incident response. Open to a final-year internship (PFE) from February 2027. Tangier, Morocco." width="100%" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-banner-dark-mobile.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-banner-light-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-banner-dark.svg" />
+  <img src="https://raw.githubusercontent.com/omarbabba779xx/omarbabba779xx/main/assets/profile-banner-light.svg" alt="Omar Babba. Governance and risk, detection engineering, and incident response. Open to a final-year internship (PFE) from February 2027. Tangier, Morocco." width="100%" />
 </picture>
 
 <p align="center">
